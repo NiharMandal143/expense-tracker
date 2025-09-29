@@ -286,6 +286,6 @@ Ans : One-Time Password
 
 89.ADS acts as a
  Ans : LDAP Proxy Server 
-
+    
 90.Which protocol does Accops HyID primarily use for secure authentication and authorization?
 Ans :    RADIUS 
